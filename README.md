@@ -32,14 +32,11 @@ _Bachelor of Computer Science, Chungbuk National University in 2025 (GPA: 3.99/4
 | 프로젝트명 | 주제 | 유형 | 기간 | 링크 |
 |---|---|---|---|---|
 | SIGKILL | 실시간 개발자 퀴즈 게임 | 팀 | 26.01 ~ 진행중 | [🔗](https://github.com/Team-GuLab/sigkill) |
-| DevTime | 개발자 개발 시간 관리 플랫폼 | 개인 | 26.02 ~ 진행중 | [🔗](https://github.com/wonza-hub/dev-time) |
 | CBNU-MoaBoa | 교내 공지사항 통합 플랫폼 | 개인 | 25.04 ~ 진행중 | [🔗](https://github.com/wonza-hub/cbnu-moaboa) |
 | wangnOOni | 인공지능 기반 운전자 행위 감지 | 팀 | 24.04 ~ 24.11 | [🔗](https://github.com/wonza-hub/wangnOOni-client) |
 | NestNet | 학술 동아리 홈페이지 | 팀 | 23.07 ~ 24.02 | [🔗](https://github.com/wonza-hub/Client) |
 | Vuisiness | 상권 공공 빅데이터 활용 통계 시각화 | 팀 | 24.04 ~ 24.06 | [🔗](https://github.com/wonza-hub/vuisiness) |
 | AWS 동적 자원 관리 | 클라우드 컴퓨팅 교과목 프로젝트 | 개인 | 24.11 ~ 24.12 | [🔗](https://github.com/wonza-hub/aws-dynamic-resource-management-program) |
-| CluBNU | 교내 중앙 동아리 플랫폼 (중단) | 팀 | 25.04 ~ - | [🔗](https://github.com/wonza-hub/CluBNU-client) |
-
 
 #### Posts & Baekjoon
 <p align='center'>
@@ -51,6 +48,13 @@ _Bachelor of Computer Science, Chungbuk National University in 2025 (GPA: 3.99/4
 
 - [React 공식 문서(한글) 번역 및 오타 수정](https://github.com/reactjs/ko.react.dev/issues?q=state%3Aclosed%20is%3Apr%20author%3Awonza-hub)
 - [MSW 공식 문서 오타 수정](https://github.com/mswjs/mswjs.io/pull/518)
+
+#### Experience
+| 경험 | 유형 | 주최 | 기간 | 링크 |
+|---|---|---|---|---|
+| 오픈소스 컨트리뷰션 아카데미 - 모던자바스크립트 문서번역 (체험형) | 대외 | 정보통신산업진흥원 | 26.05 ~ 현재 (5주) | [🔗](https://velog.io/@one1_programmer/%ED%9A%8C%EA%B3%A0-%EC%98%A4%ED%94%88-%EC%86%8C%EC%8A%A4-%EC%BB%A8%ED%8A%B8%EB%A6%AC%EB%B7%B0%EC%85%98-%EC%95%84%EC%B9%B4%EB%8D%B0%EB%AF%B8-%EC%B2%B4%ED%97%98%ED%98%95-1%EC%A3%BC%EC%B0%A8) |
+| 휴맥스 - 야놀자 [Law.ai](https://www.law365ai.com/) 프론트엔드 개발 | 일경험 인턴 | 고용노동부 | 25.06 ~ 25.11 |  |
+
 
 #### Certificates
 정보처리기사, AWS-SAA(801점), 리눅스마스터2급, SQLD, ADsP, TOPCIT 4수준(677점)
