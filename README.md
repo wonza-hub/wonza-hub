@@ -47,6 +47,7 @@ _Bachelor of Computer Science, Chungbuk National University in 2025 (GPA: 3.99/4
 #### Opensource
 
 - [React 공식 문서(한글) 번역 및 오타 수정](https://github.com/reactjs/ko.react.dev/issues?q=state%3Aclosed%20is%3Apr%20author%3Awonza-hub)
+- [코어 자바스크립트(한글) 번역](https://github.com/javascript-tutorial/ko.javascript.info/pull/1875)
 - [MSW 공식 문서 오타 수정](https://github.com/mswjs/mswjs.io/pull/518)
 
 #### Experience
