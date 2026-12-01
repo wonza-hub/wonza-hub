@@ -62,5 +62,3 @@ _Bachelor of Computer Science, GPA: 3.99/4.50_
 
 #### Certificates
 정보처리기사, AWS-SAA(801점), 리눅스마스터2급, SQLD, ADsP, TOPCIT 4수준(677점)
-
-Now, I'm studying... 👇
