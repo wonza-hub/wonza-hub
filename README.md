@@ -33,11 +33,8 @@ _Bachelor of Computer Science, GPA: 3.99/4.50_
 |---|---|---|---|---|
 | FocusMakers | 인공지능 기반 수험생 타이머 | 팀 | 26.06 ~ 진행중 | [🔗](https://github.com/breathless-youth/frontend) |
 | SIGKILL | 실시간 개발자 퀴즈 게임 | 팀 | 26.01 ~ 26.03 | [🔗](https://github.com/Team-GuLab/sigkill) |
-| CBNU-MoaBoa | 교내 공지사항 통합 플랫폼 | 개인 | 25.06 ~ 25.09 | [🔗](https://github.com/wonza-hub/cbnu-moaboa) |
 | wangnOOni | 인공지능 기반 운전자 행위 감지 | 팀 | 24.04 ~ 24.11 | [🔗](https://github.com/wonza-hub/wangnOOni-client) |
 | NestNet | 학술 동아리 홈페이지 | 팀 | 23.07 ~ 24.02 | [🔗](https://github.com/wonza-hub/Client) |
-| Vuisiness | 상권 공공 빅데이터 활용 통계 시각화 | 팀 | 24.04 ~ 24.06 | [🔗](https://github.com/wonza-hub/vuisiness) |
-| AWS 동적 자원 관리 | 클라우드 컴퓨팅 교과목 프로젝트 | 개인 | 24.11 ~ 24.12 | [🔗](https://github.com/wonza-hub/aws-dynamic-resource-management-program) |
 
 #### Posts & Baekjoon
 <p align='center'>
