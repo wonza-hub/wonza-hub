@@ -52,7 +52,7 @@ _Bachelor of Computer Science, GPA: 3.99/4.50_
 | 경험 | 유형 | 주최 | 기간 | 링크 |
 |---|---|---|---|---|
 | AI·SW마에스트로 - SW 창업트랙 참여 | 교육 | 과학기술정보통신부 | 26.05 ~ 26.12 |  |
-| 오픈소스 컨트리뷰션 아카데미 - 모던자바스크립트 문서번역 (체험형) | 대외 | 정보통신산업진흥원 | 26.05 ~ 현재 (5주) | [🔗](https://velog.io/@one1_programmer/%ED%9A%8C%EA%B3%A0-%EC%98%A4%ED%94%88-%EC%86%8C%EC%8A%A4-%EC%BB%A8%ED%8A%B8%EB%A6%AC%EB%B7%B0%EC%85%98-%EC%95%84%EC%B9%B4%EB%8D%B0%EB%AF%B8-%EC%B2%B4%ED%97%98%ED%98%95-1%EC%A3%BC%EC%B0%A8) |
+| 오픈소스 컨트리뷰션 아카데미 - 모던자바스크립트 문서번역 (체험형) | 대외 | 정보통신산업진흥원 | 26.05 ~ 26.06 (5주) | [🔗](https://velog.io/@one1_programmer/%ED%9A%8C%EA%B3%A0-%EC%98%A4%ED%94%88-%EC%86%8C%EC%8A%A4-%EC%BB%A8%ED%8A%B8%EB%A6%AC%EB%B7%B0%EC%85%98-%EC%95%84%EC%B9%B4%EB%8D%B0%EB%AF%B8-%EC%B2%B4%ED%97%98%ED%98%95-1%EC%A3%BC%EC%B0%A8) |
 | 휴맥스 - 야놀자 법률관리솔루션[Law.ai](https://www.law365ai.com/) 프론트엔드 개발 | 일경험 인턴 | 고용노동부 | 25.06 ~ 25.11 |  |
 | 클라우드 커리어의 시작: AWS 기반 DevOps 엔지니어 교육 - Jenkins·ArgoCD 기반 GitOps CI/CD 구축 | 교육 | 멋쟁이사자처럼 | 24.06 ~ 24.11 |  |
 
